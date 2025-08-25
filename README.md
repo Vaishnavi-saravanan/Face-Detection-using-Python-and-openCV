@@ -15,7 +15,6 @@ The system utilizes the **Haar Cascade Classifier** to detect human faces from a
 - **OpenCV (cv2)**  
 
 ##  Project Structure  
-
 1. Clone the repository  
    ```bash
    git clone https://github.com/Vaishnavi-saravanan/Face-Detection-using-Python-and-openCV.git
